@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BOGO Offer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <section class="bogo-wrapper">
+      <main>
+        <h2>YAY! It's BOGO</h2>
+
+        <form id="bogo-form">
+          <fieldset>
+            <!-- Box 1 -->
+            <article class="box" data-price="10">
+              <div class="top_section">
+                <label>
+                  <input type="radio" name="plan" value="1-unit" />
+                  1 Unit
+                  <span class="badge">10% Off</span>
+                </label>
+                <div class="price_main">
+                  <strong>$10.00 USD</strong>
+                  <span class="old-price">$24.00 USD</span>
+                </div>
+              </div>
+
+              <div class="details">
+                <p>Standard Price</p>
+                <div class="row">
+                  <label>#1</label>
+
+                  <div class="select-group">
+                    <label for="size1a">Size</label>
+                    <select id="size1a" name="size1a">
+                      <option>S</option>
+                      <option>M</option>
+                      <option>L</option>
+                    </select>
+                  </div>
+
+                  <div class="select-group">
+                    <label for="color1a">Colour</label>
+                    <select id="color1a" name="color1a">
+                      <option value="" disabled selected hidden>Colour</option>
+                      <option>Black</option>
+                      <option>White</option>
+                      <option>Red</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="row">
+                  <label>#2</label>
+
+                  <div class="select-group">
+                    <select id="size1b" name="size1b">
+                      <option>S</option>
+                      <option>M</option>
+                      <option>L</option>
+                    </select>
+                  </div>
+
+                  <div class="select-group">
+                    <select id="color1b" name="color1b">
+                      <option value="" disabled selected hidden>Colour</option>
+                      <option>Black</option>
+                      <option>White</option>
+                      <option>Red</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Box 2 -->
+
+            <article class="box" data-price="10">
+              <div class="top_section">
+                <div class="most-popular">
+                  <span>MOST POPULAR</span>
+                </div>
+                <label>
+                  <input type="radio" name="plan" value="1-unit" />
+                  2 Unit <span class="badge" 1>20% Off</span>
+                </label>
+                <div class="price_main">
+                  <strong>$18.00 USD</strong>
+                  <span class="old-price">$24.00 USD</span>
+                </div>
+              </div>
+
+              <div class="details">
+                <div class="row">
+                  <label>#1</label>
+
+                  <div class="select-group">
+                    <label for="size1a">Size</label>
+                    <select id="size1a" name="size1a">
+                      <option>S</option>
+                      <option>M</option>
+                      <option>L</option>
+                    </select>
+                  </div>
+
+                  <div class="select-group">
+                    <label for="color1a">Colour</label>
+                    <select id="color1a" name="color1a">
+                      <option value="" disabled selected hidden>Colour</option>
+                      <option>Black</option>
+                      <option>White</option>
+                      <option>Red</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="row">
+                  <label>#2</label>
+
+                  <div class="select-group">
+                    <select id="size1b" name="size1b">
+                      <option>S</option>
+                      <option>M</option>
+                      <option>L</option>
+                    </select>
+                  </div>
+
+                  <div class="select-group">
+                    <select id="color1b" name="color1b">
+                      <option value="" disabled selected hidden>Colour</option>
+                      <option>Black</option>
+                      <option>White</option>
+                      <option>Red</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <!-- Box 3 -->
+            <article class="box" data-price="24">
+              <div class="top_section">
+                <label>
+                  <input type="radio" name="plan" value="3-unit" />
+                  3 Unit <span class="badge">30% Off</span>
+                </label>
+                <div class="price_main">
+                  <strong>$24.00 USD</strong>
+                  <span class="old-price">$24.00 USD</span>
+                </div>
+              </div>
+
+              <div class="details">
+                <p>Extra Value Pack</p>
+              </div>
+            </article>
+          </fieldset>
+
+          <section class="summary">
+            <div class="info">
+              <p class="delivery">Free Delivery</p>
+              <p class="total">
+                Total: $<span id="total_price">0.00</span> USD
+              </p>
+            </div>
+            <button type="submit" class="add-to-cart">+ Add to Cart</button>
+          </section>
+        </form>
+      </main>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
